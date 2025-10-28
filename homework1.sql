@@ -292,6 +292,7 @@ WHERE EXISTS (
         AND m2.grade < 3
     )
 );
+
 -- Запрос 14
 SELECT s.last_name, s.first_name, AVG(m.grade) as avg_grade
 FROM student s
